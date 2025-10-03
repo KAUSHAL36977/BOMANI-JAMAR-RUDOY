@@ -4,7 +4,8 @@ import { Mail, Phone, MapPin, Send, CheckCircle } from 'lucide-react'
 import { Button } from './ui/button'
 import { Input } from './ui/input'
 import { Textarea } from './ui/textarea'
-import logoImage from 'figma:asset/597b2f9c91894cfc39eeb970b98f57a65716f31a.png'
+import Image from 'next/image'
+import { logoImage } from '../lib/images'
 
 export function ContactSection() {
   const containerRef = useRef<HTMLDivElement>(null)
@@ -102,7 +103,7 @@ export function ContactSection() {
           >
             {/* Brand Statement */}
             <div className="p-8 rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10">
-              <img src={logoImage} alt="BOMANI" className="h-12 w-auto mb-6" />
+              <Image src={logoImage} alt="BOMANI" width={120} height={48} className="h-12 w-auto mb-6" />
               <p className="text-gray-300 leading-relaxed mb-6">
                 BOMANI represents the pinnacle of automotive artistry. Each vehicle is meticulously 
                 crafted for those who demand excellence without compromise.
@@ -303,7 +304,7 @@ export function ContactSection() {
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, delay: 1.8 }}
         >
-          <img src={logoImage} alt="BOMANI" className="h-8 w-auto mx-auto mb-4 opacity-50" />
+          <Image src={logoImage} alt="BOMANI" width={80} height={32} className="h-8 w-auto mx-auto mb-4 opacity-50" />
           <p className="text-gray-500 text-sm tracking-wider">
             © 2024 BOMANI Automotive. Redefining Velocity.
           </p>

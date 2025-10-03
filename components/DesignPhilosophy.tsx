@@ -111,7 +111,7 @@ export function DesignPhilosophy() {
               animate={isInView ? { opacity: 1, x: 0 } : {}}
               transition={{ duration: 0.8, delay: 1.4 }}
             >
-              "We don't build cars. We craft dreams that happen to have wheels."
+              &ldquo;We don&apos;t build cars. We craft dreams that happen to have wheels.&rdquo;
               <footer className="text-sm text-gray-500 mt-3 not-italic tracking-wider">
                 — Chief Design Officer, BOMANI
               </footer>

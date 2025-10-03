@@ -232,8 +232,8 @@ export function BrandStoryTimeline() {
         >
           <div className="max-w-4xl mx-auto">
             <blockquote className="text-2xl md:text-4xl text-gray-300 italic mb-8 leading-relaxed">
-              "We don't just build cars. We craft the future of human mobility, 
-              where technology serves beauty, and performance serves purpose."
+              &ldquo;We don&apos;t just build cars. We craft the future of human mobility, 
+              where technology serves beauty, and performance serves purpose.&rdquo;
             </blockquote>
             <div className="flex flex-col items-center">
               <div className="w-16 h-16 rounded-full bg-gradient-to-r from-blue-600 to-cyan-600 mb-4 flex items-center justify-center">

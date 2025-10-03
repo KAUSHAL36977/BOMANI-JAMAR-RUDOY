@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'react'
-import { motion, AnimatePresence } from 'motion/react'
+import { motion, AnimatePresence } from 'framer-motion'
 import { Menu, X } from 'lucide-react'
-import logoImage from 'figma:asset/597b2f9c91894cfc39eeb970b98f57a65716f31a.png'
+import Image from 'next/image'
+import { logoImage } from '../lib/images'
 
 export function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -42,7 +43,7 @@ export function Navigation() {
             whileHover={{ scale: 1.05 }}
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
-            <img src={logoImage} alt="BOMANI" className="h-8 w-auto" />
+            <Image src={logoImage} alt="BOMANI" width={80} height={32} className="h-8 w-auto" />
           </motion.div>
 
           {/* Desktop Navigation */}

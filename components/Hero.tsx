@@ -1,8 +1,8 @@
-import { motion, useScroll, useTransform } from 'motion/react'
+import { motion, useScroll, useTransform } from 'framer-motion'
 import { ChevronDown } from 'lucide-react'
 import { useRef } from 'react'
-import logoImage from 'figma:asset/597b2f9c91894cfc39eeb970b98f57a65716f31a.png'
-import carImage from 'figma:asset/29b297f378d01b4b8734e2816945141f411fec5a.png'
+import Image from 'next/image'
+import { logoImage, carFrontImage } from '../lib/images'
 
 export function Hero() {
   const containerRef = useRef<HTMLDivElement>(null)
@@ -25,7 +25,7 @@ export function Hero() {
         <div 
           className="w-full h-full bg-cover bg-center bg-no-repeat"
           style={{
-            backgroundImage: `linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url(${carImage})`,
+            backgroundImage: `linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url(${carFrontImage})`,
           }}
         />
       </motion.div>
@@ -45,7 +45,7 @@ export function Hero() {
           transition={{ duration: 1, delay: 0.5 }}
           className="mb-8"
         >
-          <img src={logoImage} alt="BOMANI" className="h-20 md:h-32 w-auto mx-auto mb-6" />
+          <Image src={logoImage} alt="BOMANI" width={200} height={80} className="h-20 md:h-32 w-auto mx-auto mb-6" />
         </motion.div>
 
         {/* Main Tagline */}

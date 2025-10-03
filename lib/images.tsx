@@ -52,6 +52,7 @@ export function ImageWithFallback(props: {
   return (
     <Image
       {...props}
+      alt={props.alt}
       fill={!props.width || !props.height}
       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
       quality={90}

@@ -77,7 +77,7 @@ export function PerformanceSection() {
             transition={{ duration: 0.8, delay: 0.4 }}
           >
             Every number tells a story of engineering precision and relentless pursuit of perfection. 
-            These aren't just statistics—they're promises of an extraordinary driving experience.
+            These aren&apos;t just statistics—they&apos;re promises of an extraordinary driving experience.
           </motion.p>
         </motion.div>
 

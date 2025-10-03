@@ -135,7 +135,7 @@ export function InteractiveGallery() {
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            Explore every detail of BOMANI's revolutionary design through our 
+            Explore every detail of BOMANI&apos;s revolutionary design through our 
             interactive gallery of engineering artistry.
           </motion.p>
         </motion.div>
@@ -203,9 +203,11 @@ export function InteractiveGallery() {
                 onClick={() => openLightbox(activeCategory, index)}
               >
                 {/* Image */}
-                <img
+                <Image
                   src={image.src}
                   alt={image.title}
+                  width={400}
+                  height={300}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />
                 
@@ -324,9 +326,11 @@ export function InteractiveGallery() {
               transition={{ duration: 0.3 }}
               onClick={(e) => e.stopPropagation()}
             >
-              <img
+              <Image
                 src={allImages[lightboxIndex]?.src}
                 alt={allImages[lightboxIndex]?.title}
+                width={800}
+                height={600}
                 className="max-w-full max-h-[80vh] object-contain rounded-2xl"
               />
               

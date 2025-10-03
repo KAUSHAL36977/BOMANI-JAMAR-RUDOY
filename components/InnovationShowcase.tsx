@@ -93,7 +93,7 @@ export function InnovationShowcase() {
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            Technology that doesn't just power the future—it creates it. Explore the revolutionary 
+            Technology that doesn&apos;t just power the future—it creates it. Explore the revolutionary 
             innovations that make BOMANI the pinnacle of automotive evolution.
           </motion.p>
         </motion.div>

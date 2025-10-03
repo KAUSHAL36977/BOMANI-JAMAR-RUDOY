@@ -1,4 +1,4 @@
-import { motion } from 'motion/react'
+import { motion } from 'framer-motion'
 
 export function StyleGuide() {
   return (
@@ -134,7 +134,7 @@ export function StyleGuide() {
                   <div className="text-sm text-gray-400">Heading 4 - 20px, Weight 500</div>
                 </div>
                 <div>
-                  <div className="text-lg mb-2" style={{ fontWeight: 400 }}>Experience the future of automotive excellence with BOMANI's revolutionary approach to performance, luxury, and innovation.</div>
+                  <div className="text-lg mb-2" style={{ fontWeight: 400 }}>Experience the future of automotive excellence with BOMANI&apos;s revolutionary approach to performance, luxury, and innovation.</div>
                   <div className="text-sm text-gray-400">Body Text - 18px, Weight 400, Line Height 1.7</div>
                 </div>
                 <div>
